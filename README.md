@@ -154,7 +154,8 @@ It should build for Windows and Linux too, but nobody has tried yet.
 
 ## The paper
 
-[**Designing for the Thickest Air**](paper/Designing-for-the-Thickest-Air.pdf) (PDF, 5 pages): the
+[**Designing for the Thickest Air**](paper/Designing-for-the-Thickest-Air.pdf) (PDF, 5 pages,
+[doi:10.5281/zenodo.25659000](https://doi.org/10.5281/zenodo.25659000)): the
 mathematics of nozzles that must work at sea level, and eight launch nozzles made with this app.
 Its sources, and how AI was used for it, are in [`paper/`](paper).
 

@@ -1,5 +1,5 @@
 // The DOI Zenodo reserves for this record, once there is one: "10.5281/zenodo.…"
-#let doi = ""
+#let doi = "10.5281/zenodo.25659000"
 #let D = json("data/designs.json")
 #let A = json("data/analysis.json")
 #let N = (:)

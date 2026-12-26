@@ -55,6 +55,23 @@ private slots:
         }
     }
 
+    void flownEngines()
+    {
+        // An ideal engine does better than the real one, but not by much: vacuum Isp at the
+        // published chamber pressure (bar) and expansion ratio.
+        const struct { const char *name; int propellant; double pc, eps, ispVac; } engines[] = {
+            {"F-1", 0, 70, 16, 304}, {"Merlin 1D", 0, 97, 16, 311}, {"RD-180", 0, 257, 36.87, 337.8}, {"RS-25", 1, 206, 69, 452.3}};
+        for (const auto &e : engines) {
+            Inputs in;
+            in.propellant = e.propellant;
+            in.pc = e.pc;
+            in.eps = e.eps;
+            const Design d = design(in);
+            const double efficiency = e.ispVac / d.isp(d.cfVac);
+            QVERIFY2(efficiency > 0.9 && efficiency < 1, qPrintable(QStringLiteral("%1: %2").arg(QLatin1String(e.name)).arg(efficiency)));
+        }
+    }
+
     void contours()
     {
         // Over everything the sliders allow: from chamber to exit without a jump, narrowing to

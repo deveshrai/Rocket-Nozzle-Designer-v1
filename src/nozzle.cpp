@@ -10,9 +10,12 @@ const double Pi = 3.14159265358979323846;
 double rad(double deg) { return deg * Pi / 180; }
 } // namespace
 
+// LOX / LH2 is fitted to a chemical-equilibrium calculation at a mixture ratio of 6 and 100 bar.
+// Its gamma is the one that gives the performance of the expanding, recombining exhaust (c* and
+// vacuum Isp within 1% from 50 to 206 bar and ratios of 10 to 150), not the chamber gas's own 1.19.
 const std::vector<Propellant> Propellants = {
     {"LOX / RP-1", 1.22, 3670, 22.2},
-    {"LOX / LH2", 1.20, 3400, 13.4},
+    {"LOX / LH2", 1.16, 3530, 13.5},
     {"LOX / Methane", 1.21, 3550, 20.0},
     {"N2O / HTPB", 1.25, 3200, 26.0},
     {"H2O2 (90%)", 1.26, 1020, 22.1},

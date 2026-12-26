@@ -116,7 +116,8 @@ $$C_F = \sqrt{\frac{2\gamma^2}{\gamma-1}\left(\frac{2}{\gamma+1}\right)^{\frac{\
 
 Real engines come in a few percent lower: there's no boundary layer, divergence loss,
 incomplete combustion or change of chemistry along the way. The propellants are typical
-values, not a chemical-equilibrium calculation like NASA's CEA. Cooling, thermal stress,
+values, not a chemical-equilibrium calculation like NASA's CEA, except that LOX / LH2 is fitted
+to one: its exhaust recombines as it expands, which gives back too much energy to ignore. Cooling, thermal stress,
 buckling and the injector aren't considered at all.
 
 > [!WARNING]

@@ -158,6 +158,13 @@ It should build for Windows and Linux too, but nobody has tried yet.
 mathematics of nozzles that must work at sea level, and eight launch nozzles made with this app.
 Its sources, and how AI was used for it, are in [`paper/`](paper).
 
+## Citing it
+
+> Rai, D. (2026). *Rocket Nozzle Designer* (Version 1.0.1) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.25658603
+
+[10.5281/zenodo.25658602](https://doi.org/10.5281/zenodo.25658602) always leads to the newest version.
+
 ## Where it comes from
 
 It began as a sample app for [PeroxIDE](https://github.com/deveshrai/perox-tools), written in

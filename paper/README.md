@@ -1,7 +1,7 @@
 # Designing for the Thickest Air
 
 [`Designing-for-the-Thickest-Air.pdf`](Designing-for-the-Thickest-Air.pdf): the paper, by Devesh Rai. The designs were made with
-[Rocket Nozzle Designer](https://github.com/deveshrai/Rocket-Nozzle-Designer-v1). The eight nozzles as STEP, STL and CSV are
+[Rocket Nozzle Designer](https://github.com/deveshrai/Rocket-Nozzle-Designer-v1) ([doi:10.5281/zenodo.25658603](https://doi.org/10.5281/zenodo.25658603)). The eight nozzles as STEP, STL and CSV are
 with the [1.0.1 release](https://github.com/deveshrai/Rocket-Nozzle-Designer-v1/releases/tag/v1.0.1).
 
 These are calculations with an ideal model. Nothing was built or tested, and the paper has not been peer reviewed. The

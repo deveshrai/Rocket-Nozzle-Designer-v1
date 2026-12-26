@@ -283,7 +283,7 @@ Three statements carry most of the design. Match the pressure for one altitude. 
 
 \[8\] Wikipedia, "Rocketdyne F-1" and "SpaceX Merlin", read December 2026.
 
-\[9\] D. Rai, _Rocket Nozzle Designer_ (2026), commit 1a7d2a7, #link("https://github.com/deveshrai/Rocket-Nozzle-Designer-v1/tree/1a7d2a7d748714e167408323611496450e2d36b7")[github.com/deveshrai/Rocket-Nozzle-Designer-v1].
+\[9\] D. Rai, _Rocket Nozzle Designer_ (2026), commit 1a7d2a7, #link("https://github.com/deveshrai/Rocket-Nozzle-Designer-v1/tree/1a7d2a7d748714e167408323611496450e2d36b7")[github.com/deveshrai/Rocket-Nozzle-Designer-v1]. Released as 1.0.1, #link("https://doi.org/10.5281/zenodo.25658603")[doi:10.5281/zenodo.25658603]
 
 \[10\] D. G. Goodwin et al., _Cantera_ 3.2.0 (2025). #link("https://doi.org/10.5281/zenodo.17620923")[doi:10.5281/zenodo.17620923]
 ]

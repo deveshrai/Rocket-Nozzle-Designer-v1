@@ -152,6 +152,12 @@ pictures on this page.
 
 It should build for Windows and Linux too, but nobody has tried yet.
 
+## The paper
+
+[**Designing for the Thickest Air**](paper/Designing-for-the-Thickest-Air.pdf) (PDF, 5 pages): the
+mathematics of nozzles that must work at sea level, and eight launch nozzles made with this app.
+Its sources, and how AI was used for it, are in [`paper/`](paper).
+
 ## Where it comes from
 
 It began as a sample app for [PeroxIDE](https://github.com/deveshrai/perox-tools), written in
@@ -163,3 +169,5 @@ its own, with a better STEP export, the full standard atmosphere, and fixes.
 
 [MIT](LICENSE) or [Apache-2.0](LICENSE-APACHE), as you like. The downloads include Qt, under
 the LGPL version 3: see [THIRD-PARTY.md](THIRD-PARTY.md).
+
+The paper is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

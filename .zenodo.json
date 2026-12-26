@@ -1,0 +1,35 @@
+{
+  "title": "Rocket Nozzle Designer",
+  "upload_type": "software",
+  "version": "1.0.1",
+  "creators": [
+    {
+      "name": "Rai, Devesh"
+    }
+  ],
+  "description": "<p>Pick a propellant, a chamber pressure and a thrust, and get the rocket nozzle: its shape, its performance, a 3D model, and STEP, STL and CSV files. For Mac and Android, written in C++ and QML with Qt 6.</p>\n<p>The physics is ideal-rocket theory: steady, one-dimensional, isentropic flow. It is for learning and first sketches. Don't build and fire something from its numbers alone.</p>\n<p>Version 1.0.1 corrects the gas properties of LOX / LH2.</p>\n<p><strong>Paper.</strong> <a href=\"https://github.com/deveshrai/Rocket-Nozzle-Designer-v1/blob/main/paper/Designing-for-the-Thickest-Air.pdf\">Designing for the Thickest Air</a> derives the mathematics and designs eight launch nozzles with the app. It is in the code's repository, not in this record.</p>\n<p><strong>Use of AI.</strong> The app was developed with Claude Code (Anthropic), which the commit history credits as co-author. Claude also calculated the LOX / LH2 gas properties.</p>\n<p><strong>License.</strong> MIT or Apache-2.0, as you like.</p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "rocket nozzle",
+    "rocket propulsion",
+    "thrust coefficient",
+    "Rao nozzle",
+    "amateur rocketry",
+    "CAD",
+    "Qt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/deveshrai/Rocket-Nozzle-Designer-v1",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/deveshrai/Rocket-Nozzle-Designer-v1/blob/main/paper/Designing-for-the-Thickest-Air.pdf",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
